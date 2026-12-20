@@ -1,6 +1,5 @@
 
 import { Link, useNavigate } from "react-router-dom";
-
 import {
   Users,
   MapPin,
@@ -97,21 +96,21 @@ function Dashboard() {
             <Image size={19} />
             Memories
           </a>
-
-          <a className="nav-item" href="#expenses">
-            <Wallet size={19} />
-            Expenses
-          </a>
-
-          <a className="nav-item" href="#events">
-            <CalendarDays size={19} />
-            Events
-          </a>
-
-          <a className="nav-item" href="#calls">
-            <Video size={19} />
-            Calls
-          </a>
+          <Link className="nav-item" to="/expenses">
+  <Wallet size={19} />
+  Expenses
+</Link>
+          
+          <Link className="nav-item" to="/events">
+  <CalendarDays size={19} />
+  <span>Events</span>
+</Link>
+          
+          <Link className="nav-item" to="/calls">
+  <Video size={19} />
+  <span>Calls</span>
+</Link>
+          
 
         </nav>
 
@@ -162,14 +161,15 @@ function Dashboard() {
           </div>
 
           <div className="header-actions">
-
-            <button
-              className="notification-button"
-              aria-label="Notifications"
-            >
-              <Bell size={20} />
-              <span></span>
-            </button>
+            <Link
+  to="/notifications"
+  className="notification-button"
+  aria-label="Notifications"
+>
+  <Bell size={20} />
+  <span></span>
+</Link>
+            
 
             <div className="header-avatar">CU</div>
 
