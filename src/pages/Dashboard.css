@@ -1,0 +1,60 @@
+
+/* DASHBOARD LOGOUT BUTTON */
+
+.logout-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 20px;
+  background: #6c4bd2;
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(108, 75, 210, 0.18);
+  white-space: nowrap;
+}
+
+.logout-button:hover {
+  background: #5638b8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(108, 75, 210, 0.25);
+}
+
+.logout-button:active {
+  transform: translateY(0);
+}
+
+/* MOBILE LOGOUT BUTTON */
+
+@media (max-width: 450px) {
+  .header-actions {
+    gap: 9px;
+  }
+
+  .logout-button {
+    padding: 9px 12px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .logout-button svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .header-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .notification-button {
+    width: 36px;
+    height: 36px;
+  }
+}

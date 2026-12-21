@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate,Link } from "react-router-dom";
 import {
   Users,
   Mail,
@@ -105,9 +105,10 @@ function Login() {
             </div>
 
             <div className="forgot-row">
-              <a href="#" onClick={(e) => e.preventDefault()}>
-                Forgot password?
-              </a>
+              <Link to="/forgot-password">
+  Forgot password?
+</Link>
+              
             </div>
 
             {error && <p className="form-error">{error}</p>}
@@ -123,7 +124,9 @@ function Login() {
           </div>
 
           <p className="signup-note">
-            Don't have an account? <a href="#" onClick={(e) => e.preventDefault()}>Contact your group admin</a>
+            Don't have an account? <a href="mailto:">
+  Contact your group admin
+</a>
           </p>
         </div>
       </div>

@@ -1,0 +1,280 @@
+
+.activity-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.activity-summary-card {
+  padding: 22px;
+  border: 1px solid #eeeaf5;
+  border-radius: 15px;
+  background: #fff;
+}
+
+.activity-summary-card span {
+  color: #898596;
+  font-size: 13px;
+}
+
+.activity-summary-card h2 {
+  margin: 12px 0 0;
+  color: #25213a;
+  font-size: 27px;
+}
+
+.activity-content {
+  padding: 24px;
+  border: 1px solid #eeeaf5;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.activity-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.activity-heading h3 {
+  margin: 0 0 6px;
+  color: #25213a;
+  font-size: 19px;
+}
+
+.activity-heading p {
+  margin: 0;
+  color: #898596;
+  font-size: 13px;
+}
+
+.activity-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.activity-buttons button,
+.activity-clear-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: none;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.activity-refresh-btn {
+  background: #f0edfb;
+  color: #6854a7;
+}
+
+.activity-export-btn {
+  background: #6854a7;
+  color: #fff;
+}
+
+.activity-toolbar {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.activity-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  max-width: 420px;
+  padding: 0 14px;
+  border: 1px solid #e9e6ef;
+  border-radius: 10px;
+  color: #888397;
+}
+
+.activity-search input {
+  width: 100%;
+  height: 42px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #25213a;
+}
+
+.activity-toolbar select {
+  min-width: 160px;
+  padding: 0 12px;
+  border: 1px solid #e9e6ef;
+  border-radius: 10px;
+  background: #fff;
+  color: #454052;
+}
+
+.activity-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.activity-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.activity-table th {
+  padding: 14px 12px;
+  background: #f8f7fc;
+  color: #777386;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.activity-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f0edf4;
+  color: #514d60;
+  font-size: 13px;
+}
+
+.activity-action {
+  font-weight: 600;
+  color: #343044 !important;
+}
+
+.activity-category {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f0edfb;
+  color: #6854a7;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.activity-view-btn {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f0edfb;
+  color: #6854a7;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.activity-empty {
+  padding: 40px 15px;
+  color: #898596;
+  text-align: center;
+}
+
+.activity-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 20px;
+  color: #898596;
+  font-size: 12px;
+}
+
+.activity-clear-btn {
+  background: #ffeded;
+  color: #cf4c4c;
+}
+
+.activity-clear-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.activity-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(25, 20, 40, 0.55);
+}
+
+.activity-modal {
+  width: 100%;
+  max-width: 480px;
+  padding: 25px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.activity-modal h3 {
+  margin: 0 0 20px;
+  color: #25213a;
+}
+
+.activity-modal p {
+  margin: 12px 0;
+  color: #514d60;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.activity-modal button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 11px;
+  border: none;
+  border-radius: 9px;
+  background: #6854a7;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .activity-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .activity-content {
+    padding: 16px;
+  }
+
+  .activity-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .activity-toolbar {
+    flex-direction: column;
+  }
+
+  .activity-search {
+    max-width: none;
+  }
+
+  .activity-toolbar select {
+    height: 42px;
+  }
+
+  .activity-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .activity-summary {
+    grid-template-columns: 1fr;
+  }
+}
